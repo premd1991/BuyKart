@@ -1,0 +1,4 @@
+.MuiBadge-badge{background-color: red !important;}
+.ReactCollapse--collapse {
+    transition: height 300ms;
+  }
